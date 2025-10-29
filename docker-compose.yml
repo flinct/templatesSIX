@@ -1,0 +1,17 @@
+# YAML configuration file for Docker Compose version 3.8
+#version: '3.8'
+
+# Define services
+services:
+  # Backend service
+  cypress-wa:
+    build: .  # Build the Docker image using the Dockerfile in the current directory
+    # ports:
+    #   - "3030:3030"  # Forward the container's port 3333 to the host machine's port 3333 for accessing the backend service
+    # volumes:
+    #   - ./app:/app 
+    env_file:
+      - .env  # Load environment variables from the .env file in the current directory
+    # environment:
+    #   -   CYPRESS_baseUrl: "https://sap.satuinbox.com"
+    # command: npx cypress run

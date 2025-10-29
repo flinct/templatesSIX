@@ -1,0 +1,38 @@
+$env:CYPRESS_baseUrl="https://dev.satuinbox.com"; npx cypress run --spec "cypress/e2e/1SAP-spam-login.cy.js"
+
+$env:CYPRESS_baseUrl="https://dev.satuinbox.com"; $env:NUM_RUNS=10; npx cypress run --spec "cypress/e2e/1SAP-spam-login.cy.js"
+
+$env:CYPRESS_baseUrl="https://dev.satuinbox.com"; npx cypress run --spec "cypress/e2e/1SAP-spam-login.cy.js" 
+
+
+
+
+
+command untuk putty :
+login as: risyandi
+
+risyandi@gcp-id-nprd-app-01:~$ cd ..
+
+risyandi@gcp-id-nprd-app-01:/home$ cd ..
+
+risyandi@gcp-id-nprd-app-01:/$ ls -l
+
+risyandi@gcp-id-nprd-app-01:/$ cd srv
+
+risyandi@gcp-id-nprd-app-01:/srv$ ls
+
+risyandi@gcp-id-nprd-app-01:/srv$ cd chat-wa-broadcast-staging
+risyandi@gcp-id-nprd-app-01:/srv/chat-wa-broadcast-staging$ docker compose logs
+
+risyandi@gcp-id-nprd-app-01:~$ ls
+CI-Satuinbox
+risyandi@gcp-id-nprd-app-01:~$ cd CI-Satuinbox/
+risyandi@gcp-id-nprd-app-01:~/CI-Satuinbox$ ls
+Dockerfile  cypress  cypress.config.js  docker-compose.yml  login.cy.js  package-lock.json  package.json
+risyandi@gcp-id-nprd-app-01:~/CI-Satuinbox$ git pull
+docker compose up --build --detach ==up code
+
+crontab -e      ==edit
+        -l      ==list
+        ctr o   ==untuk save
+        ctr x   ==untuk exit
